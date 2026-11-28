@@ -20,9 +20,10 @@ filter was drawn.
 
 To keep subscription usage within a feasible range, given the size of the two
 samples, I decided that Haiku 5.5 would most likely be the best fit for the
-task. On the Artificial Analysis benchmark it scores similar to or above Sonnet 5.5
-(low), Sonnet (medium) and Opus 5.5 (low) (Insert Link) at about 1/4 to 1/2 of
-the price, which also roughly transfers to subscription usage.
+task. On the Artificial Analysis benchmark it scores similar to or above Sonnet
+5.5 (low), Sonnet (medium) and Opus 5.5 (low) at about 1/4 to 1/2 of the price
+<sup>[1](https://slopalytics.com/)</sup>, which also roughly transfers to
+subscription usage.
 
 ## Tests
 ### Test Run I
