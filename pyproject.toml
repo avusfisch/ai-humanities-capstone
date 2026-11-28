@@ -1,0 +1,12 @@
+[project]
+name = "ai-humanities-capstone"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.1",
+    "pandas-stubs>=3.1.0.261029",
+    "tqdm>=4.70.1",
+]
+
+[tool.basedpyright]
+typeCheckingMode = "standard"
